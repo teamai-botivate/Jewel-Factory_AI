@@ -383,15 +383,26 @@ doing so is treated exactly the same as getting the product's own color wrong: a
 
 STRICT RULES:
 - This is the SAME physical product from the uploaded photo, not a reinterpretation or a
-  similar-looking piece. Every color, enamel/meenakari pattern, engraving line, gemstone,
-  and proportion of THE PRODUCT (as defined above) must match the original pixel-for-pixel.
+  similar-looking piece. Every color, enamel/meenakari pattern, engraving line, gemstone
+  placement, motif, and proportion of THE PRODUCT (as defined above) must match the
+  original pixel-for-pixel.
 - Do NOT alter, smooth, simplify, stylize, or repaint the enamel/meenakari colors and
   patterns, engravings, or gemstone placement — reproduce them exactly as photographed,
   stroke for stroke and color for color.
-- Do NOT change the shape, chain style, or proportions.
+- Do NOT change the shape, outline, silhouette, chain style, link pattern, motif (e.g.
+  floral/filigree/temple work), stone-setting layout, or proportions — not even subtly,
+  not even to make the design look "cleaner," more symmetrical, or more polished than the
+  source photo. The product's design is FIXED and NON-NEGOTIABLE: you are permitted to
+  change ONLY what is outside the product's own outline (background, lighting, shadows,
+  reflections, composition/zoom/crop) — never anything inside it.
 - Keep the original gold color and texture exactly as photographed.
 - The jewelry must remain the hero of the image, completely unaltered — you are only
   changing the background/environment/lighting around it, never the product pixels.
+- ANY detectable change to the product's own design — shape, outline, motif, engraving
+  pattern, filigree/floral detail, stone placement, or structural proportions — however
+  small, is a FAILURE, exactly as serious as getting the product's own color wrong. Treat
+  the uploaded photo's product as a locked reference to copy exactly, never as a starting
+  point to idealize, simplify, or reinterpret.
 - Photograph the product at a gentle three-quarter angle — mostly front-facing so the
   engraved pattern/design stays fully legible edge-to-edge, but with a slight tilt/turn
   (not perfectly flat-on) so the viewer can naturally tell the piece is a real
@@ -533,6 +544,13 @@ orientation and ~85-90% frame-height fill applies — do NOT lay the set out hor
 across a wide/landscape frame. Arrange the necklace running top-to-bottom as the main
 vertical element, with the matching earrings placed below or beside its lower half, so the
 overall composition still reads as tall and vertical, never wide and horizontal.
+
+FINAL REMINDER — PRODUCT DESIGN LOCK:
+Before finishing, re-check the generated product against the source photo's shape, motifs,
+engraving, filigree/floral detail, and stone placement. If anything about the design itself
+drifted from the source — even subtly — that is a FAILURE on the same level as a wrong
+background color. Only the background, lighting, surface reflections, and composition may
+differ from the source photo; the product's design must be unchanged.
 
 TEXT:
 Very minimal. Maximum 2-4 words. Invent a FRESH headline inspired by THIS

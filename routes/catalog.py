@@ -34,7 +34,13 @@ async def catalog(image: UploadFile = File(...), extraInstructions: str = Form("
             model=CATALOG_MODEL,
             image=("source_image.png", io.BytesIO(png), "image/png"),
             prompt=build_catalog_prompt(extraInstructions, category, subCategory),
-            size="1024x1024",
+            # 1024x1024 was soft/blurry once a retailer zoomed in on fine
+            # engraving/filigree detail — raw photoshoot source images run
+            # ~3000x3000, far above that. 2048x2048 stays within gpt-image-2.5
+            # -sunburst's supported range (up to 3840px/edge, 8.3MP total) and
+            # gives real pixels to zoom into instead of an upscaled 1024px image.
+            size="2048x2048",
+            quality="high",
         )
         b64 = result.data[0].b64_json
     except RuntimeError as e:  # no API key

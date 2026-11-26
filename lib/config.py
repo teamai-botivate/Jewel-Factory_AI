@@ -32,7 +32,10 @@ def openai_client() -> OpenAI:
 API_KEY = os.environ.get("AI_FEATURES_API_KEY")
 
 # Image models (kept identical to the working Colab pipeline).
-CATALOG_MODEL = os.environ.get("CATALOG_MODEL", "gpt-image-2")
+# CATALOG_MODEL upgraded from gpt-image-2 (deprecated, OpenAI shutdown
+# 2027-02-10) to gpt-image-2.5-sunburst (OpenAI's current detailed-editing
+# model) alongside the /catalog size/quality bump — see routes/catalog.py.
+CATALOG_MODEL = os.environ.get("CATALOG_MODEL", "gpt-image-2.5-sunburst")
 # Transparent try-on is a 2-step pipeline (matches the proven Colab notebook):
 # step 1 positions the product on a plain grey background (TRANSPARENT_MODEL),
 # step 2 strips it to real alpha transparency via the native background=
